@@ -1,0 +1,23 @@
+[
+    {
+        "time": 1000,
+        "type": "tap",
+        "direction": "left"
+    },
+    {
+        "time": 1500,
+        "type": "tap",
+        "direction": "right"
+    },
+    {
+        "time": 2000,
+        "type": "hold",
+        "direction": "up",
+        "endTime": 3500
+    },
+    {
+        "time": 4000,
+        "type": "tap",
+        "direction": "down"
+    }
+]
